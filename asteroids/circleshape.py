@@ -20,11 +20,10 @@ class CircleShape(pygame.sprite.Sprite):
 
     def draw(self, screen: pygame.Surface) -> None:
         # must override
-        pass
+        raise NotImplementedError
 
     def update(self, dt: float) -> None:
-        # must override
-        pass
+        raise NotImplementedError
 
     def collides_with(self, other):
         sum_rad = self.radius + other.radius
